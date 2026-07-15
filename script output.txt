@@ -1,0 +1,28 @@
+PS D:\data analytics> python clean_data.py
+📊 Initial Dataset Shape: 1200 rows, 14 columns
+
+🔍 Checking for null values before cleaning:
+OrderID              0
+Date                 0
+CustomerID           0
+Product              0
+Quantity             0
+UnitPrice            0
+ShippingAddress      0
+PaymentMethod        0
+OrderStatus          0
+TrackingNumber       0
+ItemsInCart          0
+CouponCode         309
+ReferralSource       0
+TotalPrice           0
+dtype: int64
+
+👥 Found 0 duplicate Order IDs.
+
+🛠️ Correcting formats and standardizing columns...
+✅ Numeric columns formatted and TotalPrice cross-verified against math errors.
+
+📊 Final Cleaned Dataset Shape: 1200 rows, 14 columns
+🎉 Success! The fully prepared dataset has been saved to: 'Cleaned_ECommerce_Orders.csv'
+PS D:\data analytics> 
